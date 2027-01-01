@@ -1,2 +1,3 @@
 # Networking
 ...
+<img width="1651" height="590" alt="Screenshot 2027-01-01 223706" src="https://github.com/user-attachments/assets/3386ddb3-2c85-4c75-9cff-fd7e44967b76" />
