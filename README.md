@@ -52,5 +52,3 @@ The following Cisco IOS commands were used to verify network configurations:
 
 **Platform:** Cisco Packet Tracer  
 **Domain:** Computer Networking | Enterprise LAN | Layer 2 Switching
-
-<img width="1651" height="590" alt="Screenshot 2027-01-01 223706" src="https://github.com/user-attachments/assets/3386ddb3-2c85-4c75-9cff-fd7e44967b76" />
